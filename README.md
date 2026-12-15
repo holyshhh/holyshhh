@@ -1,4 +1,4 @@
-### 👋 Hello, world!
+## 👋 Hello, world!
 
 ![Tistory](https://shields.io/badge/Blog-EB531F?style=flat-square&logo=tistory&logoColor=white) [![Portfolio Badge](https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=Notion&logoColor=white&link=https://app.notion.com/p/Sihwa-Lee-24c99aae039a8017a771f6cdae3cba35)](https://app.notion.com/p/Sihwa-Lee-24c99aae039a8017a771f6cdae3cba35)
 
@@ -7,9 +7,7 @@
 - 📊 어떤 변화가 유저에게 도움이 됐는지 분석하는 데 관심이 많습니다.
 - 🤝 동료와 즐겁게 협업하며, 편리하면서 작은 웃음도 주는 기능을 만들고 싶습니다.
 
-#### 언어 및 도구
-
-### 언어 및 도구
+#### Tech Stack
 
 - ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)  
   AI 논문의 아키텍처 재현 및 실험
