@@ -1,6 +1,6 @@
 ## 👋 Hello, world!
 
-![Tistory](https://shields.io/badge/Blog-EB531F?style=flat-square&logo=tistory&logoColor=white) [![Portfolio Badge](https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=Notion&logoColor=white&link=https://app.notion.com/p/Sihwa-Lee-24c99aae039a8017a771f6cdae3cba35)](https://app.notion.com/p/Sihwa-Lee-24c99aae039a8017a771f6cdae3cba35)
+[![Tistory](https://shields.io/badge/Blog-EB531F?style=flat-square&logo=tistory&logoColor=white&link=https://holyshhh.tistory.com/)](https://holyshhh.tistory.com/) [![Portfolio Badge](https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=Notion&logoColor=white&link=https://app.notion.com/p/Sihwa-Lee-24c99aae039a8017a771f6cdae3cba35)](https://app.notion.com/p/Sihwa-Lee-24c99aae039a8017a771f6cdae3cba35)
 
 
 - 💡 유저가 겪는 문제를 찾아, 직접 만들고 검증하는 주니어 AI 개발자입니다.
